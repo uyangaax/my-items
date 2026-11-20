@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #030a17;
+  color: #eaedf3;
+  font-family: Arial, sans-serif;
+}
+
+.inventory {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 24px;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #64748b;
+}
+
+.items-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+.item-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px;
+  transition: 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+}
+
+.item-emoji {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.rarity {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.rarity.common {
+  background: #394b61;
+  color: #fff;
+}
+
+.rarity.rare {
+  background: #019bf0;
+  color: #fff;
+}
+
+.rarity.epic {
+  background: #a855f7;
+  color: #fff;
+}
+
+.rarity.legendary {
+  background: #ffb200;
+  color: #fff;
+}
+
+.item-card.common {
+  background: #182435;
+  border: 3px solid #394b61;
+}
+
+.item-card.rare {
+  background: #002941;
+  border: 3px solid #019bf0;
+}
+
+.item-card.epic {
+  background: #37065a;
+  border: 3px solid #a855f7;
+}
+
+.item-card.legendary {
+  background: #421807;
+  border: 3px solid #ffb200;
+}
+
+.item-card h2 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.item-type {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.power {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #f1f5f9;
+  margin-top: 18px;
+  padding-top: 14px;
+  font-size: 13px;
+}
+
+.power span {
+  color: #959da9;
+}
+
+.power strong {
+  color: #7f838a;
+  font-size: 16px;
+}
+
+.items-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 600px) {
+  .inventory {
+    padding: 25px 16px;
+  }
+}
