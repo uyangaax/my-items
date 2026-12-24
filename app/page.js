@@ -1,4 +1,5 @@
 import { ItemList } from "./ItemList";
+import { items } from "./itemsData";
 import "./items.css";
 
 export default function Home() {

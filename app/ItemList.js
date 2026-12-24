@@ -1,4 +1,4 @@
-import { items } from "./items";
+import { items } from "./itemsData";
 import { ItemCard } from "./ItemCard";
 
 export function ItemList() {
